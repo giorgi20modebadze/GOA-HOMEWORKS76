@@ -1,12 +1,12 @@
 let sum = 0
 let i = 1
-let num
+let num = Number(prompt("enter number: "))
 
 do {
-    num = Number(prompt("enter number: "))
+    
     sum += i
     i++
-} while (i <= num)
+} while (1 <= num)
 
 console.log(sum)
 
