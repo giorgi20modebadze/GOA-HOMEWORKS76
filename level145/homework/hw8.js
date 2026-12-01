@@ -4,5 +4,6 @@ let newArray = numbers.map(item => {
     return item * 2
 })
 
+
 console.log(newArray)
 
