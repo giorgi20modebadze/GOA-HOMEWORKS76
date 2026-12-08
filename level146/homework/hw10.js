@@ -18,3 +18,5 @@ console.log(newArray2)
 console.log(newArray3)
 console.log(newArray4)
 console.log(index)
+
+

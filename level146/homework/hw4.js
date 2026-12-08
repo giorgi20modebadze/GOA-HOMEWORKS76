@@ -14,3 +14,5 @@ let Index = numbers.findIndex(num => num > 20)
 console.log(index)
 console.log(newArray)
 console.log(newArray1)
+
+
